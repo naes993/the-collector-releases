@@ -6,6 +6,15 @@
     <description>Updates for The Collector</description>
     <language>en</language>
     <item>
+      <title>Version 0.4.5</title>
+      <pubDate>Sat, 12 Dec 2026 01:48:48 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Closing one of two windows of an app (seen with Claude) no longer leaves a dead tab in its group that, when picked, sent the app&#x27;s other window wandering. Tabs whose window Claude hands a new accessibility element keep following their group.</p>]]></description>
+      <enclosure url="https://github.com/naes993/the-collector-releases/releases/download/v0.4.5/The-Collector-0.4.5.zip" sparkle:edSignature="LGjIFEl+MP5LrlFpi0I5QTu58P3tLvmcX2JFq85B/oLIYlblgt0RbiRKncAn/USxLAsTlwKa5e7r1XvMxAsuDQ==" length="3241964" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.4.4</title>
       <pubDate>Thu, 19 Nov 2026 04:36:57 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
